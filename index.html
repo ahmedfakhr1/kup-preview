@@ -17,11 +17,12 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/archivo-1f977c.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans-046090.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-cups-780.webp" imagesrcset="img/hero-cups-780.webp 780w, img/hero-cups.webp 1200w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/cut-cup.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/logo-vertical.png" fetchpriority="high">
 <style>html.fl body{opacity:0}body{transition:opacity .25s ease}</style>
 <script>(function(){var d=document.documentElement,seen=0;try{seen=localStorage.getItem('kup-intro')}catch(e){}d.className+=' fl '+(seen?'hold':'veil');var n=2,f=document.fonts;function off(){d.classList.remove('fl')}function one(){--n||off()}if(f&&f.load){f.load('800 1em Archivo').then(one,one);f.load('400 1em "Instrument Sans"').then(one,one)}else off();setTimeout(off,1200);setTimeout(function(){d.classList.remove('veil');d.classList.remove('hold')},3500)})()</script>
-<link rel="stylesheet" href="fonts.css?v=1">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "KUP", "description": "Specialty coffee and matcha bar in New Cairo. The Art of Brew & Matcha.", "url": "https://ahmedfakhr1.github.io/kup-preview/", "image": "https://ahmedfakhr1.github.io/kup-preview/img/og.jpg", "logo": "https://ahmedfakhr1.github.io/kup-preview/img/logo.png", "telephone": "+20 155 570 6711", "servesCuisine": ["Coffee", "Matcha", "Bakery"], "hasMenu": "https://ahmedfakhr1.github.io/kup-preview/menu.html", "address": {"@type": "PostalAddress", "streetAddress": "Shop D1, Muse El Midan Mall", "addressLocality": "New Cairo", "addressCountry": "EG"}, "hasMap": "https://www.google.com/maps/search/?api=1&query=KUP+Muse+El+Midan+Mall+New+Cairo", "sameAs": ["https://www.instagram.com/kup_eg/", "https://www.tiktok.com/@kup_eg"]}</script>
 </head>
 <body class="home">
@@ -56,8 +57,8 @@
 <main id="main">
 <span id="top-sentinel" aria-hidden="true" style="position:absolute;top:96px;left:0;width:1px;height:1px"></span>
 <section class="hero" id="top" aria-label="KUP">
-  <img class="hero-img" src="img/hero-cups-780.webp" srcset="img/hero-cups-780.webp 780w, img/hero-cups.webp 1200w" sizes="100vw" width="1200" height="1600" alt="A latte with a heart in the foam, in a paper cup with the blue KUP blob print, among stacked cups" fetchpriority="high" data-first>
-  <div class="strip" aria-hidden="true"><img src="img/logo-vertical.png" width="300" height="823" alt=""></div>
+  <div class="hero-mark"><img src="img/logo-vertical.png" width="300" height="823" alt="KUP" fetchpriority="high" data-first></div>
+  <div class="hero-cupbox"><img class="hero-img cut" src="img/cut-cup.webp" width="921" height="1167" alt="A KUP paper cup with the blue blob print and the mascot, topped with torched marshmallows" fetchpriority="high" data-first></div>
   <div class="hero-copy">
     <h1>The Art of Brew &amp; Matcha</h1>
     <a class="btn" href="menu.html">See the menu</a>
@@ -65,20 +66,21 @@
 </section>
 <a class="trio" href="menu.html" aria-label="Hot, Ice or Blended: choose yours on the menu"><span><svg class="star-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.00 1.60L14.88 8.04L21.89 8.79L16.66 13.51L18.11 20.41L12.00 16.90L5.89 20.41L7.34 13.51L2.11 8.79L9.12 8.04Z"/></svg>Hot.</span><span><svg class="star-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.00 1.60L14.88 8.04L21.89 8.79L16.66 13.51L18.11 20.41L12.00 16.90L5.89 20.41L7.34 13.51L2.11 8.79L9.12 8.04Z"/></svg>Ice.</span><span><svg class="star-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.00 1.60L14.88 8.04L21.89 8.79L16.66 13.51L18.11 20.41L12.00 16.90L5.89 20.41L7.34 13.51L2.11 8.79L9.12 8.04Z"/></svg>Blended.</span></a>
 
-<section class="moods sec" aria-labelledby="moods-h">
-  <div class="wrap">
-    <h2 class="h2" id="moods-h">Two moods. One KUP.</h2>
-    <div class="pair">
-      <figure><img src="img/pair-a.webp" width="1000" height="1250" alt="Hands with light blue nails holding a matcha frappe in a KUP cup and an iced latte in a KUP can" loading="lazy"></figure>
-      <figure><img src="img/pair-b.webp" width="1000" height="1250" alt="An iced latte in a KUP can and a matcha frappe in a KUP cup held up over a shadowed floor" loading="lazy"></figure>
-    </div>
-    <p class="pair-cap">Matcha for the moment. Coffee for the mood. KUP it your way.</p>
+<section class="pst pst--moods on-ink" aria-labelledby="moods-h">
+  <p class="pst__type" aria-hidden="true"><span>Two moods.</span><span class="sky">One KUP.</span></p>
+  <div class="pst__obj pst__obj--duo">
+    <img class="cut a" src="img/cut-matcha.webp" width="653" height="847" alt="An iced matcha in a clear KUP cup with the bubble logo sticker" loading="lazy">
+    <img class="cut b" src="img/cut-can-latte.webp" width="301" height="788" alt="An iced latte in a clear KUP can, espresso over milk" loading="lazy">
+  </div>
+  <div class="pst__cap">
+    <h2 id="moods-h"><span class="sr">Two moods. One KUP. </span>KUP it your way.</h2>
+    <p>Matcha for the moment. Coffee for the mood.</p>
   </div>
 </section>
 
 <section class="matcha on-ink" aria-labelledby="matcha-h">
+  <h2 class="giant" id="matcha-h"><span>No grass</span> <span>was</span> <span>harmed.</span></h2>
   <div class="matcha-tx">
-    <h2 class="h2" id="matcha-h">No grass was harmed.</h2>
     <p class="m100"><b>100%</b> Japanese matcha</p>
     <ul class="mlist"><li>Kokonut Kloud Matcha</li><li>Dirty Matcha</li><li>Affo-Matcha</li></ul>
     <a class="btn btn-milk" href="menu.html#matcha">See the matcha menu</a>
@@ -86,43 +88,37 @@
   <div class="matcha-ph"><img src="img/matcha-can.webp" width="950" height="1600" alt="Matcha poured from a watering can into a KUP cup standing on the grass" loading="lazy"></div>
 </section>
 
-<section class="beans sec" aria-labelledby="beans-h">
-  <div class="wrap beans-g">
-    <div class="beans-tx">
-      <h2 class="h2" id="beans-h">Koffee Beans</h2>
-      <p class="lead">All 100% Arabica. Take any of them home in 200&nbsp;g or 1&nbsp;kg.</p>
-      <ul class="bean-list"><li class="bean"><h3>Velvet Dream</h3><p class="org">Colombia and Brazil, house blend</p><p class="muted">Cocoa nibs, dried apricot, velvety body.</p></li><li class="bean"><h3>Kolo-Kolo</h3><p class="org">Colombia, single origin</p><p class="muted">Black currant, red cherries, milk chocolate.</p></li><li class="bean"><h3>Slow-Mo</h3><p class="org">Colombia, decaf blend</p><p class="muted">Dark chocolate, caramel, citrus fruit.</p></li><li class="bean"><h3>Ethiopia Guji</h3><p class="org">Ethiopia, Yirgacheffe region</p><p class="muted">Lavender, berries, honey.</p></li><li class="bean"><h3>Rica-Rica</h3><p class="org">Costa Rica, single origin</p><p class="muted">Milk chocolate, molasses, peach.</p></li></ul>
-      <a class="btn" href="menu.html#beans">See beans and sizes</a>
-    </div>
-    <div class="beans-ph"><img src="img/espresso-pour.webp" width="1000" height="1333" alt="Espresso poured from a steel jug into a clear KUP can of iced milk" loading="lazy"></div>
+<section class="pst pst--koffee" id="beans" aria-labelledby="beans-h">
+  <div class="pst__cap pst__cap--top">
+    <h2 id="beans-h"><span class="sr">Koffee Beans. </span>All 100% Arabica.</h2>
+    <p>Take any of them home in 200&nbsp;g or 1&nbsp;kg.</p>
+    <ul class="bean-pills"><li>Velvet Dream</li><li>Kolo-Kolo</li><li>Slow-Mo</li><li>Ethiopia Guji</li><li>Rica-Rica</li></ul>
+    <a class="btn" href="menu.html#beans">See beans and sizes</a>
+  </div>
+  <p class="pst__type" aria-hidden="true"><span>Koffee</span></p>
+  <div class="pst__obj pst__obj--foot"><img class="cut" src="img/cut-can-espresso.webp" width="365" height="795" alt="A clear KUP can of iced latte, espresso swirling through the milk" loading="lazy"></div>
+</section>
+
+<section class="pst pst--kx" aria-labelledby="kx-h">
+  <p class="pst__type" aria-hidden="true"><span>Kroissant</span><span class="sky">&times; KUP</span></p>
+  <div class="pst__obj pst__obj--print"><img class="cut" src="img/kroissant-cans.webp" width="1024" height="1360" alt="Two KUP cans of iced coffee beside a sesame Kroissant on a turquoise plate" loading="lazy"></div>
+  <div class="pst__cap">
+    <h2 id="kx-h"><span class="sr">Kroissant &times; KUP. </span>Savoury and sweet kroissants, sandwiches and kakes.</h2>
+    <div class="row-btns"><a class="btn" href="menu.html#bakery">See the bakery menu</a><a class="tlink" href="https://www.talabat.com/egypt" target="_blank" rel="noopener">Order on Talabat</a></div>
   </div>
 </section>
 
-<section class="kx sec" aria-labelledby="kx-h">
-  <div class="wrap kx-g">
-    <div class="kx-ph"><img src="img/kroissant-cans.webp" width="1024" height="1360" alt="Two KUP cans of iced coffee beside a sesame Kroissant on a turquoise plate" loading="lazy"></div>
-    <div>
-      <h2 class="h2" id="kx-h">Kroissant &times; KUP</h2>
-      <p class="lead">Savoury and sweet kroissants, sandwiches and kakes.</p>
-      <div class="row-btns"><a class="btn" href="menu.html#bakery">See the bakery menu</a><a class="tlink" href="https://www.talabat.com/egypt" target="_blank" rel="noopener">Order on Talabat</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="winter on-sky sec" aria-labelledby="winter-h">
-  <div class="wrap">
-    <h2 class="h2" id="winter-h">Leave the noise behind. Embrace the calm.</h2>
-    <div class="winter-g">
-      <div class="winter-ph"><img src="img/winter-marshmallows.webp" width="1012" height="1350" alt="Torched marshmallows on a hot chocolate" loading="lazy"></div>
-      <div class="winter-tx">
-        <p class="lead">A little coffee, a little peace, and a moment that&rsquo;s just yours.</p>
-        <ul class="wlist">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4.2L12 6.5l2.5-2.3M9.5 19.8L12 17.5l2.5 2.3"/></svg><span><b>Orange Hot Choko</b><br>Belgian chocolate, fresh orange, marshmallows.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4.2L12 6.5l2.5-2.3M9.5 19.8L12 17.5l2.5 2.3"/></svg><span><b>Vanilla Date, Ginger Bread, Pumpkin Spice</b><br>As lattes and as matchas.</span></li>
-        </ul>
-        <a class="btn" href="menu.html#hot-choko">See the winter drinks</a>
-      </div>
-    </div>
+<section class="pst pst--winter on-sky" aria-labelledby="winter-h">
+  <p class="pst__type" aria-hidden="true"><span>Calm.</span></p>
+  <div class="pst__obj pst__obj--print"><img class="cut" src="img/print-winter.webp" width="1012" height="759" alt="Torched marshmallows on a hot chocolate" loading="lazy"></div>
+  <div class="pst__cap">
+    <h2 id="winter-h">Leave the noise behind. Embrace the calm.</h2>
+    <p>A little coffee, a little peace, and a moment that&rsquo;s just yours.</p>
+    <ul class="wlist">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4.2L12 6.5l2.5-2.3M9.5 19.8L12 17.5l2.5 2.3"/></svg><span><b>Orange Hot Choko</b>, Belgian chocolate, fresh orange, marshmallows.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4.2L12 6.5l2.5-2.3M9.5 19.8L12 17.5l2.5 2.3"/></svg><span><b>Vanilla Date, Ginger Bread, Pumpkin Spice</b>, as lattes and as matchas.</span></li>
+    </ul>
+    <a class="btn" href="menu.html#hot-choko">See the winter drinks</a>
   </div>
 </section>
 
@@ -164,7 +160,7 @@
   <p>Arabic is not in this preview, it will be live in the final version.</p>
   <button class="btn" type="button" data-close>Close</button>
 </dialog>
-<script src="site.js?v=1" defer></script>
-<script src="motion.js?v=1" defer></script>
+<script src="site.js?v=2" defer></script>
+<script src="motion.js?v=2" defer></script><script src="poster.js?v=2" defer></script>
 </body>
 </html>
